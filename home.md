@@ -12,17 +12,17 @@
 
 ### 安装:
 
-` /bin/bash <(curl -sL https://github.com/liaojiwei1/goku/raw/main/galan.sh) 你的域名 端口1 端口2`
+` /bin/bash <(curl -sL https://github.com/galan12/goku/raw/main/galan.sh) 你的域名 端口1 端口2`
 
 你的域名修改为绑定机器的域名，如(wwww.galan.com)
 
 端口1 端口2: 为两个小于65535的数字，非法传入会默认为（10011，10012）
 例：
 
-`/bin/bash <(curl -sL https://gokuapp.oss-cn-hongkong.aliyuncs.com/v2/vless/galan.sh) www.galan.com 10023 10024`
+`/bin/bash <(curl -sL https://github.com/galan12/goku/raw/main/galan.sh) www.galan.com 10023 10024`
 
 ### 卸载：
 
-`/bin/bash <(curl -sL https://github.com/liaojiwei1/goku/raw/main/uninstall.sh)`
+`/bin/bash <(curl -sL https://github.com/galan12/goku/raw/main/uninstall.sh)`
 
 ***
