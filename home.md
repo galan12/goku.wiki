@@ -16,7 +16,7 @@
 
 你的域名修改为绑定机器的域名，如(wwww.galan.com)
 
-端口1 端口2: 为两个小于65535的数字，非法传入会默认为（10011，10012）
+端口1 端口2 连接端口: 为两个小于65535的数字
 例：
 
 `/bin/bash <(curl -sL https://github.com/galan12/goku/raw/main/galan.sh) www.galan.com 11100 11200 11300`
